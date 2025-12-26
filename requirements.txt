@@ -1,0 +1,26 @@
+# Temel
+python-dotenv==1.0.0
+streamlit==1.32.0
+
+# PDF/DOCX metin çıkarma
+pypdf2==3.0.1
+python-docx==1.1.2
+pdfminer.six==20221105
+# OCR için (görsel tabanlı PDF'ler için)
+pytesseract==0.3.10
+pdf2image==1.16.3
+Pillow==10.2.0
+
+# NLP ve NER
+spacy==3.7.2
+regex==2023.12.25
+
+# Veritabanı ve arama
+# sqlite3 comes with Python
+
+# Değerlendirme
+numpy==1.24.3
+pandas==2.0.3
+
+
+
